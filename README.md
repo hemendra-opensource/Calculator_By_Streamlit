@@ -4,19 +4,37 @@ This project is a beginner-friendly calculator application built using Python an
 
 Features:
 
-Addition
-Subtraction
-Multiplication
-Division
-Division-by-zero error handling
-Simple and responsive UI
+• Addition
+
+• Subtraction
+
+• Multiplication
+
+• Division
+
+• Division-by-zero error handling
+
+• Simple and responsive UI
 
 Tech Stack:
 
-Python
-Streamlit
+• Python
+
+• Streamlit
 
 ## Installation
 
 ```bash
 pip install -r requirements.txt
+
+## Running the Application
+
+```bash
+streamlit run app.py
+```
+
+If the `streamlit` command is not recognized, run:
+
+```bash
+python -m streamlit run app.py
+```
